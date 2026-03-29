@@ -14,3 +14,4 @@ use Illuminate\Http\Request;
 */
 
 Route::middleware('auth:api')->get('/keyfobs/csv', 'KeyFobCsvController');
+Route::middleware('auth:api')->get('/equipment/fobs', 'EquipmentKeyFobApiController');

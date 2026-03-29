@@ -27,6 +27,8 @@ class Equipment extends Model
 {
     use PresentableTrait, SoftDeletes;
 
+    const DELETED_AT = 'removed_at';
+    
     protected $presenter = 'BB\Presenters\EquipmentPresenter';
 
     /**
@@ -78,7 +80,7 @@ class Equipment extends Model
      * @var array
      */
     protected $dates = [
-        'deleted_at'
+        'removed_at'
     ];
 
     /**

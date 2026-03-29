@@ -157,7 +157,7 @@ For Apple Silicon Macs, [OrbStack](https://github.com/orbstack/orbstack) might b
 3. Build frontend assets with:
 
    ```sh
-   docker-compose run laravel npm run build
+   docker-compose run laravel npm run dev
    ```
 
 4. Start the local runtime with:
